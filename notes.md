@@ -12,7 +12,7 @@ the details when needed. I keep notes on the motivation,
 contribution, assumptions, limitations, and remaining questions.
 
 Inspired by [S. Keshav’s How to Read a Paper](https://svr-sk818-web.cl.cam.ac.uk/keshav/publications/htrap.html)
-and the reading questions in my accompanying notes.
+.
 
 ### Writing Clear Technical Reports
 
