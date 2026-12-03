@@ -2,3 +2,21 @@ title: Mohammad Hosseini
 description: Engineering, research, and technical notes
 theme: jekyll-theme-minimal
 show_downloads: false
+
+# Edit your contact details here. Keep the quotation marks.
+# Leave either contact field empty to hide it.
+email: ""
+# Include the country code. Leave empty to hide the phone number.
+phone: ""
+# Upload your PNG to this exact path; it will then appear on the home page.
+photo: "/assets/photo.png"
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: profile
+
+exclude:
+  - README.md

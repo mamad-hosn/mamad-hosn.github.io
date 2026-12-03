@@ -1,0 +1,18 @@
+---
+layout: default
+---
+
+<nav class="site-nav" aria-label="Main navigation">
+  <a class="home-button" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+  <a href="{{ '/projects.html' | relative_url }}"{% if page.url == '/projects.html' %} aria-current="page"{% endif %}>Projects</a>
+  <a href="{{ '/notes.html' | relative_url }}"{% if page.url == '/notes.html' %} aria-current="page"{% endif %}>Notes</a>
+</nav>
+
+{% if page.url == '/' %}
+  {% assign photo_file = site.static_files | where: 'path', site.photo | first %}
+  {% if photo_file %}
+    <img class="profile-photo" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.title | escape }}" width="160" height="160" decoding="async">
+  {% endif %}
+{% endif %}
+
+{{ content }}
