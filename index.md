@@ -5,8 +5,7 @@ title: Home
 
 ## About
 
-Write a short introduction describing your current work
-and research interests.
+I’m Mohammad Hosseini, a master’s student in Communication and Multimedia Engineering at FAU Erlangen–Nürnberg and a student research assistant at Fraunhofer IIS. My work focuses on wireless communications, non-terrestrial networks, and machine learning for communication systems. With a background in electrical engineering and statistics, I combine mathematical modeling, simulation, and practical experiments to understand and improve communication networks.
 
 ## CV
 
