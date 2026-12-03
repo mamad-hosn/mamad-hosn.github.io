@@ -5,9 +5,9 @@ show_downloads: false
 
 # Edit your contact details here. Keep the quotation marks.
 # Leave either contact field empty to hide it.
-email: ""
+email: "mohammad.hosseini@fau.de"
 # Include the country code. Leave empty to hide the phone number.
-phone: ""
+phone: "+491637726373"
 # Upload your PNG to this exact path; it will then appear on the home page.
 photo: "/assets/photo.png"
 
